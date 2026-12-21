@@ -1,13 +1,11 @@
 # 👋 
 
-Hi my name is **Koko**. I'm interested in C++ programming language.
-```c++
-#include <iostream>
-
-int main () {
-    std::cout << "Hello my name is Koko";
-    
-    return 0;
+Hi my name is **Koko**. I'm interested in programming.
+```java
+public class Main {
+    public static void main() {
+        System.out.println("Hi!");
+    }
 }
 ```
 
